@@ -1,0 +1,7 @@
+vector<int> nums = {2,5,3,9,5,3};
+
+vector<int> nums = {0};
+
+vector<int> nums = {4,2,0};
+
+vector<int> nums = {0,0,0,0,0};
