@@ -1,0 +1,11 @@
+string s = "fool3e7bar";
+string sub = "leet";
+vector<vector<char>> mappings = {{'e','3'},{'t','7'},{'t','8'}};
+
+string s = "fooleetbar";
+string sub = "f00l";
+vector<vector<char>> mappings = {{'o','0'}};
+
+string s = "Fool33tbaR";
+string sub = "leetd";
+vector<vector<char>> mappings = {{'e','3'},{'t','7'},{'t','8'},{'d','b'},{'p','b'}};
