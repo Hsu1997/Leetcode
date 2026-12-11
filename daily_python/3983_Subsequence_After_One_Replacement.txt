@@ -1,0 +1,8 @@
+string s = "cat";
+string t = "chat";
+
+string s = "plane";
+string t = "apple";
+
+string s = "zya";
+string t = "yzbbyz";
