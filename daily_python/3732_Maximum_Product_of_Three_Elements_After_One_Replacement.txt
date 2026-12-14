@@ -1,0 +1,5 @@
+vector<int> nums = {-5,7,0};
+
+vector<int> nums = {-4,-2,-1,-3};
+
+vector<int> nums = {0,10,0};
