@@ -1,0 +1,5 @@
+string hamsters = "H..H";
+
+string hamsters = ".H.H.";
+
+string hamsters = ".HHH.";
