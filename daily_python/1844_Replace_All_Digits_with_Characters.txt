@@ -1,0 +1,3 @@
+string s = "a1c1e1";
+
+string s = "a1b2c3d4e";
