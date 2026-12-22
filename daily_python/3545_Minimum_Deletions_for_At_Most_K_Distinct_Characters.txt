@@ -1,0 +1,11 @@
+string s = "abc";
+int k = 2;
+
+string s = "aabb";
+int k = 2;
+
+string s = "yyyzz";
+int k = 1;
+
+string s = "uxyhf";
+int k = 7;
