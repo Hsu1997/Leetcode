@@ -1,0 +1,3 @@
+string s = "abbca";
+
+string s = "code";
